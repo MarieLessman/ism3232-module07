@@ -55,7 +55,7 @@ class CalmHarborTools:
 
         Args:
             appointment_id: The appointment ID, like S100.
-            new_time: The full new appointment time, like Sat 1:00 pm.
+                 new_time: The time exactly as the customer typed it, like Sunday at 4 pm.
         """
         appointment_id = appointment_id.upper()
         if database.find_appointment(self.db_file, appointment_id) is None:

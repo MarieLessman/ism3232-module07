@@ -144,3 +144,14 @@ def service_choices(db_file):
     """Return every service name, for a dropdown."""
     rows = query_all(db_file, "SELECT name FROM services ORDER BY name")
     return [row[0] for row in rows]
+
+
+def reset_database(db_file):
+    """Delete all three tables, then build them again from schema.sql."""
+    conn = sqlite3.connect(db_file)
+    conn.execute("DROP TABLE IF EXISTS change_requests")
+    conn.execute("DROP TABLE IF EXISTS services")
+    conn.execute("DROP TABLE IF EXISTS appointments")
+    conn.commit()
+    conn.close()
+    create_tables(db_file)
