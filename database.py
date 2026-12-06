@@ -120,3 +120,27 @@ def reject_request(db_file, number):
 def all_appointments(db_file):
     """Return every appointment, for main.py."""
     return query_all(db_file, "SELECT * FROM appointments")
+
+
+def status_report(db_file):
+    """Return how many appointments have each status."""
+    sql = (
+        "SELECT status, COUNT(*) AS appointments "
+        "FROM appointments GROUP BY status ORDER BY status"
+    )
+    return query_all(db_file, sql)
+
+
+def set_appointment_status(db_file, appointment_id, status):
+    """Set the status of one appointment."""
+    change(
+        db_file,
+        "UPDATE appointments SET status = ? WHERE appointment_id = ?",
+        (status, appointment_id),
+    )
+
+
+def service_choices(db_file):
+    """Return every service name, for a dropdown."""
+    rows = query_all(db_file, "SELECT name FROM services ORDER BY name")
+    return [row[0] for row in rows]

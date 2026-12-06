@@ -60,3 +60,24 @@ def test_reject_changes_nothing_and_cannot_be_approved_later(tmp_path):
         database.find_appointment(db_file, "S102")["appointment_time"] == "Sun 1:00 pm"
     )
     assert database.waiting_requests(db_file) == []
+
+
+def test_status_report_counts_appointments(tmp_path):
+    db_file = make_db(tmp_path)
+    report = database.status_report(db_file)
+    assert report == [
+        {"status": "cancelled", "appointments": 1},
+        {"status": "confirmed", "appointments": 5},
+    ]
+
+
+def test_set_appointment_status(tmp_path):
+    db_file = make_db(tmp_path)
+    database.set_appointment_status(db_file, "S100", "cancelled")
+    assert database.find_appointment(db_file, "S100")["status"] == "cancelled"
+
+
+def test_set_appointment_status_leaves_other_rows_alone(tmp_path):
+    db_file = make_db(tmp_path)
+    database.set_appointment_status(db_file, "S100", "cancelled")
+    assert database.find_appointment(db_file, "S101")["status"] == "confirmed"
