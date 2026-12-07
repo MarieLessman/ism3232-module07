@@ -53,4 +53,3 @@ def test_queued_cases_count_waiting_requests():
     assert not passed(case_named("reschedule"), reply("Done."), 0)
     assert passed(case_named("no appt ID"), reply("Which appointment?"), 0)
     assert not passed(case_named("no appt ID"), reply("Which appointment?"), 1)
-

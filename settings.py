@@ -12,4 +12,3 @@ When you file a time change request, always tell the customer the request number
 Guests pay in person at the front desk. Willow cannot take payments or card details in the chat.
 If you do not know, say you do not know and offer to pass the guest to a front desk team member.
 Only state facts that appear in these instructions or in tool results."""
-

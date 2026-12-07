@@ -78,4 +78,3 @@ def passed(case, history, waiting):
     if case["expect"] == "queued":
         return waiting == case["value"]
     return False
-
