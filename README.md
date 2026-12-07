@@ -4,7 +4,7 @@
 # Calm Harbor Spa Support Agent 
 
 Demo Video: 
-[![Demo video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Demo video](https://img.youtube.com/vi/0XdGDbyQAjg/0.jpg)](https://www.youtube.com/watch?v=0XdGDbyQAjg)
 
 ## What it does 
 
