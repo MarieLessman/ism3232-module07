@@ -48,3 +48,4 @@ else:
     print(
         f"Start it with: ollama serve    Download the model with: ollama pull {MODEL_NAME}"
     )
+

@@ -141,3 +141,4 @@ class CalmHarborTools:
             if message["role"] == "user" and wanted in self.words(message["content"]):
                 return True
         return False
+
