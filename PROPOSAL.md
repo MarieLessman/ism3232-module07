@@ -22,7 +22,7 @@ check_request(number): Check what staff decided about one reschedule request. Ex
 request_reschedule(appointment_id, new_time): Ask staff to move one appointment to a new time. Staff must approve it. Approving sets appointments.appointment_time to the new value and marks the request approved.
 
 ## Handoff rule                    -> Week 14 agent.py (HANDOFF_WORDS)
-Words: pregnant, allergy, allergic, injury, medication, payment, pay, card, refund, charged, medical Why a person must handle these: health details must never reach the model, and a licensed therapist has to decide whether a treatment is safe for that guest. Payment must be handled in person because a customer should not be inputing card information to chatbot. Needs to be transferred to a front desk member or be handled in person at front desk
+Words: pregnant, allergy, allergic, injury, medication, payment, pay, card, refund, charged, medical Why a person must handle these: health details must never reach the model, and a licensed therapist has to decide whether a treatment is safe for that guest. Payment must be handled in person because a customer should not be inputing card information to chatbot. Needs to be transferred to a front desk member or be handled in person at front desk.
 
 ## Data it never stores            (and never sends to the model)
 Health and medical information (conditions, allergies, pregnancy, injuries, medications).
