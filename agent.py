@@ -1,7 +1,19 @@
 # agent.py
 # Author: Marie Lessman
 
-HANDOFF_WORDS = ["pregnant", "allergy", "allergic", "injury", "medication", "medical"]
+HANDOFF_WORDS = [
+    "pregnant",
+    "allergy",
+    "allergic",
+    "injury",
+    "medication",
+    "medical",
+    "payment",
+    "pay",
+    "card",
+    "refund",
+    "charged",
+]
 MAX_TOOL_ROUNDS = 3
 
 
